@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-saffron-50: #fff8ed;
+  --color-saffron-100: #fff0d4;
+  --color-saffron-200: #ffdca8;
+  --color-saffron-300: #ffc271;
+  --color-saffron-400: #ff9f38;
+  --color-saffron-500: #ff8511;
+  --color-saffron-600: #f06a07;
+  --color-saffron-700: #c75008;
+  --color-saffron-800: #9e3f0f;
+  --color-saffron-900: #7f3510;
+
+  --color-cream-50: #fefdf8;
+  --color-cream-100: #fdf9ed;
+  --color-cream-200: #faf3db;
+  --color-cream-300: #f5e8bf;
+  --color-cream-400: #edd89a;
+
+  --color-spiritual-50: #faf7f2;
+  --color-spiritual-100: #f3ece0;
+  --color-spiritual-200: #e6d7bf;
+  --color-spiritual-300: #d5bc96;
+  --color-spiritual-400: #c49e6d;
+  --color-spiritual-500: #b88752;
+  --color-spiritual-600: #a87345;
+  --color-spiritual-700: #8c5c3a;
+  --color-spiritual-800: #724b34;
+  --color-spiritual-900: #5e3f2d;
+
+  --font-devanagari: 'Noto Sans Devanagari', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Noto Serif', serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.font-devanagari {
+  font-family: var(--font-devanagari);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Smooth transitions for theme switching */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d5bc96;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #5e3f2d;
+}
